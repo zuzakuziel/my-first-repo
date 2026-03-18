@@ -1,0 +1,3 @@
+# Blood Pressure
+Blood pressure is the pressure of circulating blood against the walls of blood vessels.
+Normal resting blood pressure in an adult is approximately 120/80 mmHg.
